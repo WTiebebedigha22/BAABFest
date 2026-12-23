@@ -1,6 +1,57 @@
-# BAABFest
+<div align="center">
 
-Welcome to the official page of Benin Arts and Book Festivals page
-The Benin Arts And Books festival is set to build and provide a platform of visibility and connection between established and budding writers and all forms of art creators in Edo state and those in the diaspora. We are a consortium of like-minded creatives within Edo state who share a vision of achieving connectivity, visibility, accessibility, and enlightenment (CAVE) amongst budding and seasoned writers in and from Edo state. We are invested in creating an all-inclusive space (CAVE) for whole expressions of creative ideas and voices that define and chronicle the happenings of their time in diverse forms of art. We aim to serve as a platform of connectivity, accessibility and visibility amongst budding and seasoned writers and artists in Edo state, in Nigeria and of course, Nigerian artists in the diaspora as well.
-We aim to serve as a platform of connectivity, accessibility and visibility amongst budding and seasoned writers and artists in Edo state, in Nigeria and of course, Nigerian artists in the diaspora as well.
-Our team consist of forward thinkers and goal oriented individuals who are steadily making their mark in the contribution to the growth of the Nigerian literary society.
+# Benin Arts and Books Festival (BAABFest)
+
+**A platform for visibility, connection and creative expression.**
+
+[Website](https://baabfest.name.ng) · [Repository](https://github.com/WTiebebedigha22/BAABFest)
+
+</div>
+
+## About the festival
+
+The Benin Arts and Books Festival (BAABFest) brings together established and emerging writers, artists and other creative voices from Edo State, across Nigeria and in the diaspora.
+
+The festival is built around **CAVE — Connectivity, Accessibility, Visibility and Enlightenment**. It aims to create an inclusive space where creative work can be discovered, shared and connected with audiences and fellow practitioners.
+
+## Website
+
+This repository contains the festival's public-facing website. The site provides information about the festival and its team, showcases creative work, and gives visitors access to registration and residency information.
+
+### Public pages
+
+- Home
+- About
+- Gallery
+- Registration
+- Residency
+
+## Run locally
+
+The website is a static HTML project. Clone the repository and open `index.html` in a browser, or serve the repository root with any static development server.
+
+```bash
+git clone https://github.com/WTiebebedigha22/BAABFest.git
+cd BAABFest
+python -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+## Deployment and domain
+
+The intended custom domain is `baabfest.name.ng`. The repository includes a `CNAME` file for the custom-domain configuration. The domain is currently reported as inactive, so the live website may not be reachable until the domain registration, DNS and hosting configuration are restored.
+
+Keep the `CNAME`, hosting-provider domain settings, DNS records, sitemap and robots file aligned when restoring the site.
+
+## SEO
+
+The public pages include page-specific titles and descriptions, canonical and social metadata, and structured data where applicable. The sitemap and robots file are maintained at the site root.
+
+## Contributing
+
+Keep festival information accurate and obtain approval before publishing changes to programme details, partners, registration instructions or contact information.
+
+## License
+
+Festival branding, photography and editorial content may have separate rights. Obtain permission before reusing them.
